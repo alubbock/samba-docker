@@ -1,6 +1,6 @@
 FROM alpine
 
-RUN apk add --update \
+RUN apk add --update-cache \
     samba-common-tools \
     samba-client \
     samba-server \
