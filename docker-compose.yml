@@ -24,6 +24,7 @@ services:
       - /var/lib/samba:/var/lib/samba
       - /etc/passwd:/etc/passwd:ro
       - /etc/shadow:/etc/shadow:ro
+      - /etc/group:/etc/group:ro
       # - /share1:/share1
       # - /share2:/share2:ro  
 

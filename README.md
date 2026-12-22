@@ -11,6 +11,10 @@ This assumes you have a working Samba installation, with configuration
 in `/etc/samba` and library files in `/var/lib/samba`. If the paths
 on the host machine are different, just edit them in the Compose file.
 
+The Compose file also mounts `/etc/passwd`, `/etc/shadow` and `/etc/group`
+read-only, so that users and groups from the host can be used in share
+permissions (for example `valid users = @staff`).
+
 Based on/inspired by [dperson/samba](https://github.com/dperson/samba),
 but modified to work with/convert existing (bare metal) installations
 of Samba.
